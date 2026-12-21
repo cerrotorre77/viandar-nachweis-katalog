@@ -4,7 +4,8 @@
  * Anwendung ohne Server und ohne Begleitdateien läuft.
  */
 import heidi from './assets/heidi-logo.png';
-import viandar from './assets/viandar-mark.svg';
+import viandar from './assets/viandar-berg.png';
+import viandarLogo from './assets/viandar-logo.png';
 import eduid from './assets/switch-edu-id.png';
 import bund from './assets/logo-bund.webp';
 import dvs from './assets/logo-dvs.webp';
@@ -19,6 +20,7 @@ import heidi_sign_done from './assets/heidi-wallet/sign-done.webp';
 export default {
   heidi,
   viandar,
+  viandarLogo,
   eduid,
   bund,
   dvs,

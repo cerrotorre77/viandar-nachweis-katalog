@@ -64,7 +64,7 @@ export default function UseCasePage() {
             <p>{expert ? u.description : u.summaryPlain}</p>
             <div className="chip-row" style={{ marginTop: 2 }}>
               <span className="badge" style={{ background: 'var(--teal-light)', color: 'var(--petrol-deep)' }}>{u.state}</span>
-              <span className="badge" style={{ background: 'rgba(255,255,255,0.14)', color: '#ddf6ea' }}>Sektor {u.sector}</span>
+              <span className="badge" style={{ background: 'rgba(255,255,255,0.14)', color: '#f0f0f0' }}>Sektor {u.sector}</span>
               <span className="badge" style={{ background: 'var(--amber)', color: '#3a2a00' }}>
                 {u.gapNote || 'Bedarf offen'}
               </span>
@@ -80,7 +80,7 @@ export default function UseCasePage() {
                 <a href={u.externalDemo.href} className="btn btn--teal">
                   {u.externalDemo.label}
                 </a>
-                <span className="meta mono" style={{ fontSize: 11, color: '#ddf6ea' }}>
+                <span className="meta mono" style={{ fontSize: 11, color: '#f0f0f0' }}>
                   {u.externalDemo.note}
                 </span>
               </div>
@@ -193,7 +193,7 @@ export default function UseCasePage() {
                 {a.items.map((i) => (
                   <div key={i.name} className="stack" style={{ gap: 2 }}>
                     <span style={{ fontSize: 12.5, fontWeight: 600 }}>{i.name}</span>
-                    <span style={{ fontSize: 11, lineHeight: 1.45, color: '#abdec6' }}>{i.note}</span>
+                    <span style={{ fontSize: 11, lineHeight: 1.45, color: '#d1d1d1' }}>{i.note}</span>
                   </div>
                 ))}
               </div>

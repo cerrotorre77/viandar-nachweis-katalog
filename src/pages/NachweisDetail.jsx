@@ -343,7 +343,7 @@ function WalletPreview({ c }) {
             <span style={{ fontSize: 15, fontWeight: isStudi ? 500 : 600 }}>
               {isStudi ? 'Studierendenbescheinigung' : c.name}
             </span>
-            <span style={{ fontSize: 12.5, color: isStudi ? '#a1d2bc' : 'var(--muted)' }}>
+            <span style={{ fontSize: 12.5, color: isStudi ? '#c6c6c6' : 'var(--muted)' }}>
               {isStudi ? 'Martina Muster' : (c.walletPreview?.holder || 'Martina Meyer')}
             </span>
           </div>
@@ -353,7 +353,7 @@ function WalletPreview({ c }) {
             <img src={logo.viandar} alt="" style={{ width: 20, height: 23, objectFit: 'contain' }} />
           )}
         </div>
-        <span style={{ fontSize: 11.5, color: isStudi ? '#a1d2bc' : 'var(--muted)' }}>
+        <span style={{ fontSize: 11.5, color: isStudi ? '#c6c6c6' : 'var(--muted)' }}>
           {isStudi
             ? 'gültig bis 31.01.2027'
             : (c.walletPreview?.foot || 'Gemeinde Weinfelden · gültig bis 04.12.2026')}
@@ -783,7 +783,7 @@ function Expert({ c }) {
                 {c.lifecycle.map((l) => (
                   <div key={l.label} style={{ display: 'flex', alignItems: 'center', gap: 11 }}>
                     <span
-                      style={{ width: 9, height: 9, borderRadius: '50%', background: l.done ? 'var(--green)' : '#cce7da' }}
+                      style={{ width: 9, height: 9, borderRadius: '50%', background: l.done ? 'var(--green)' : '#e0e0e0' }}
                     />
                     <span
                       style={{

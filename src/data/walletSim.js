@@ -131,20 +131,20 @@ const SIMULATED_FIELDS = {
 /** Farbe der Karte je Nachweis, nur zur Unterscheidung im Stapel. */
 const COLORS = {
   'e-id': { bg: '#d8232a', fg: '#fff' },
-  'beta-id': { bg: '#8ba59c', fg: '#fff' },
-  wohnsitzbestaetigung: { bg: '#13804d', fg: '#fff' },
-  studicard: { bg: '#237559', fg: '#fff' },
-  ausbildungsnachweis: { bg: '#338a61', fg: '#fff' },
-  betreibungsauszug: { bg: '#3e564d', fg: '#fff' },
-  strafregisterauszug: { bg: '#5e8472', fg: '#fff' },
-  mitarbeitendenausweis: { bg: '#ffd400', fg: '#0b1f17' },
-  fuehrerausweis: { bg: '#1c6b3c', fg: '#fff' },
-  fahrzeugausweis: { bg: '#ffffff', fg: '#0b1f17' },
-  anstellungsbestaetigung: { bg: '#f0f2f4', fg: '#0b1f17' },
-  einkommensbestaetigung: { bg: '#2a6851', fg: '#fff' },
+  'beta-id': { bg: '#9f9f9f', fg: '#fff' },
+  wohnsitzbestaetigung: { bg: '#656565', fg: '#fff' },
+  studicard: { bg: '#626262', fg: '#fff' },
+  ausbildungsnachweis: { bg: '#757575', fg: '#fff' },
+  betreibungsauszug: { bg: '#505050', fg: '#fff' },
+  strafregisterauszug: { bg: '#7b7b7b', fg: '#fff' },
+  mitarbeitendenausweis: { bg: '#ffd400', fg: '#1a1a1a' },
+  fuehrerausweis: { bg: '#575757', fg: '#fff' },
+  fahrzeugausweis: { bg: '#ffffff', fg: '#1a1a1a' },
+  anstellungsbestaetigung: { bg: '#f0f2f4', fg: '#1a1a1a' },
+  einkommensbestaetigung: { bg: '#595959', fg: '#fff' },
   versicherungsnachweis: { bg: '#b1316b', fg: '#fff' },
-  versichertenkarte: { bg: '#ffffff', fg: '#0b1f17' },
-  'e-rezept': { bg: '#e8f3ec', fg: '#0b1f17' },
+  versichertenkarte: { bg: '#ffffff', fg: '#1a1a1a' },
+  'e-rezept': { bg: '#f0f0f0', fg: '#1a1a1a' },
 };
 
 function valueFor(attr) {
@@ -183,7 +183,7 @@ export const WALLET_ITEMS = credentials
       /** Felder aus dem Katalogschema, sonst als Simulation gekennzeichnet. */
       fromSchema: fromSchema.length > 0,
       fields,
-      ...(COLORS[c.id] || { bg: '#13804d', fg: '#fff' }),
+      ...(COLORS[c.id] || { bg: '#656565', fg: '#fff' }),
     };
   })
   .sort((a, b) => (ORDER[a.status] ?? 9) - (ORDER[b.status] ?? 9));

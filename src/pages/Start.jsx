@@ -27,7 +27,7 @@ function HeroCards() {
       </div>
       <div
         style={{
-          width: 118, height: 156, borderRadius: 18, background: '#c9eada', marginTop: 22,
+          width: 118, height: 156, borderRadius: 18, background: '#e2e2e2', marginTop: 22,
           display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 10,
           color: 'var(--petrol-deep)',
         }}

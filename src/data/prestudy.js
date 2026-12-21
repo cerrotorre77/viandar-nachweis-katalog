@@ -128,8 +128,8 @@ export const PARTS = [
     text: 'Eine Organisation kann mehrere Rollen tragen: im einen Fall Ausstellerin, im anderen '
       + 'Prüfstelle, oder Nachfragerin und Ausstellerin zugleich.',
     catalog: 'Der Katalog macht Rollen, Abhängigkeiten und Koordinationsbedarf sichtbar.',
-    to: '/use-cases/wohnungsmiete',
-    linkLabel: 'Rollen im Anwendungsfall',
+    to: '/wallet',
+    linkLabel: 'Sicht der Halterin',
   },
 ];
 

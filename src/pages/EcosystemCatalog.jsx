@@ -110,7 +110,7 @@ export default function EcosystemCatalog() {
         <span className="eyebrow eyebrow--light">Verankerung und Betrieb</span>
         <h2 style={{ fontSize: 21 }}>{ANCHORING.title}</h2>
         <p style={{ maxWidth: '80ch' }}>{ANCHORING.text}</p>
-        <p style={{ maxWidth: '80ch', color: '#c9eada' }}>{ANCHORING.synergy}</p>
+        <p style={{ maxWidth: '80ch', color: '#e2e2e2' }}>{ANCHORING.synergy}</p>
         <Link to={ANCHORING.to} className="btn btn--teal" style={{ alignSelf: 'flex-start' }}>
           {ANCHORING.linkLabel} <IconChevron size={17} />
         </Link>

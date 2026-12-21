@@ -9,6 +9,7 @@ import NachweisDetail from './pages/NachweisDetail.jsx';
 import UseCasePage from './pages/UseCasePage.jsx';
 import GapBoard from './pages/GapBoard.jsx';
 import Standardisierung from './pages/Standardisierung.jsx';
+import WalletPage from './pages/WalletPage.jsx';
 import Dvs4u from './pages/Dvs4u.jsx';
 import Dvs4uArchitektur from './pages/Dvs4uArchitektur.jsx';
 import EcosystemCatalog from './pages/EcosystemCatalog.jsx';
@@ -35,6 +36,7 @@ export default function App() {
             <Route path="/nachweise/:id" element={<NachweisDetail />} />
             <Route path="/use-cases/:id" element={<UseCasePage />} />
             <Route path="/standardisierung" element={<Standardisierung />} />
+          <Route path="/wallet" element={<WalletPage />} />
           <Route path="/dvs4u" element={<Dvs4u />} />
             <Route path="/dvs4u/architektur" element={<Dvs4uArchitektur />} />
           <Route path="/ecosystem-catalog" element={<EcosystemCatalog />} />

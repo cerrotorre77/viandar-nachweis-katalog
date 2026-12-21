@@ -9,6 +9,7 @@ const LINKS = [
   { to: '/standardisierung', label: 'Standardisierung' },
   { to: '/nachweise', label: 'Nachweise' },
   { to: '/gap-board', label: 'Was fehlt' },
+  { to: '/wallet', label: 'Wallet' },
   { to: '/dvs4u', label: 'DVS4U' },
 ];
 
@@ -19,11 +20,8 @@ export default function Header() {
     <header className="site-header">
       <div className="container site-header__inner">
         <NavLink to="/" className="site-header__product vc-brand" aria-label="Zur Startseite">
-          <img src={logo.viandar} alt="" />
-          <span className="stack" style={{ gap: 0 }}>
-            <span>swiyu Ecosystem Discovery Catalog</span>
-            <span className="vc-brand__by">VIANDAR Consulting</span>
-          </span>
+          <img src={logo.viandarLogo} alt="VIANDAR Consulting" className="vc-brand__logo" />
+          <span className="vc-brand__name">swiyu Ecosystem Discovery Catalog</span>
         </NavLink>
 
         <nav className="site-nav" aria-label="Hauptnavigation">

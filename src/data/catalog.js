@@ -8,7 +8,7 @@
 export const STATUS = {
   live: { label: 'Live', badge: 'badge--live', dot: 'var(--green)', plain: 'Wird ausgestellt' },
   pilot: { label: 'Pilot', badge: 'badge--pilot', dot: 'var(--teal)', plain: 'Im Pilotbetrieb' },
-  planned: { label: 'Geplant', badge: 'badge--planned', dot: '#74ebc2', plain: 'In Planung' },
+  planned: { label: 'Geplant', badge: 'badge--planned', dot: '#cfcfcf', plain: 'In Planung' },
   open: { label: 'Offene Anfrage', badge: 'badge--open', dot: 'var(--amber)', plain: 'Noch kein Aussteller' },
 };
 
@@ -2797,7 +2797,7 @@ export function getCredential(id) {
  * und Demo-Umgebungen werden hier zentral entfernt, damit die Daten selbst
  * mit dem Original vergleichbar bleiben.
  */
-const OHNE_DEMO = ['/demos', '/wallet', '/ar-wohnsitz', '/sveb', '/health', '/bra'];
+const OHNE_DEMO = ['/demos', '/ar-wohnsitz', '/sveb', '/health', '/bra'];
 const istDemo = (v) => typeof v === 'string' && (OHNE_DEMO.includes(v) || OHNE_DEMO.some((d) => v === `#${d}`) || v.includes('demo.heidi-universe.ch'));
 const ohneDemos = (o) => {
   if (Array.isArray(o)) { o.forEach(ohneDemos); return; }

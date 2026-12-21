@@ -481,7 +481,7 @@ function SchemaCheck() {
       </div>
       <div className="grid grid-2" style={{ alignItems: 'start' }}>
         <div className="dc-code">
-          <span className="dc-label" style={{ color: '#a1cab7' }}>Vorgewiesener Nachweis</span>
+          <span className="dc-label" style={{ color: '#c0c0c0' }}>Vorgewiesener Nachweis</span>
           <pre>{[
             `vct: ${vct}${c === 'retired' ? '  (Version 0.9.0)' : ''}`,
             `iss: did:webvh:…:einwohnerdienste-appenzell`,

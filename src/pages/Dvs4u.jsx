@@ -53,7 +53,7 @@ function EcosystemDiagram({ stage }) {
         <span className="eco__centre-note">{ECOSYSTEM.centreNote}</span>
         <div className="eco__circle">
           <span className="eco__person" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#338a61" strokeWidth="1.8">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#757575" strokeWidth="1.8">
               <circle cx="12" cy="8" r="3.4" />
               <path d="M5.5 19c0-3.4 2.9-5.6 6.5-5.6s6.5 2.2 6.5 5.6" strokeLinecap="round" />
             </svg>
@@ -83,7 +83,7 @@ function ProcessDiagram() {
     <div className="dproc">
       <div className="dproc__row">
         <span className="dproc__person" aria-hidden="true">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#338a61" strokeWidth="1.8">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#757575" strokeWidth="1.8">
             <circle cx="12" cy="8" r="3.4" />
             <path d="M5.5 19c0-3.4 2.9-5.6 6.5-5.6s6.5 2.2 6.5 5.6" strokeLinecap="round" />
           </svg>

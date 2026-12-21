@@ -18,15 +18,15 @@ export function FakeQr({ seed = 1, size = 190 }) {
   }, [seed]);
   const box = (r0, c0) => (
     <g key={`${r0}-${c0}`}>
-      <rect x={c0} y={r0} width="7" height="7" fill="#0b3e2c" />
+      <rect x={c0} y={r0} width="7" height="7" fill="#323232" />
       <rect x={c0 + 1} y={r0 + 1} width="5" height="5" fill="#fff" />
-      <rect x={c0 + 2} y={r0 + 2} width="3" height="3" fill="#0b3e2c" />
+      <rect x={c0 + 2} y={r0 + 2} width="3" height="3" fill="#323232" />
     </g>
   );
   return (
     <svg width={size} height={size} viewBox={`-2 -2 ${n + 4} ${n + 4}`} role="img" aria-label="Simulierter QR-Code, kodiert nichts">
       <rect x="-2" y="-2" width={n + 4} height={n + 4} fill="#fff" />
-      {cells.map(([r, c]) => <rect key={`${r}-${c}`} x={c} y={r} width="1" height="1" fill="#0b3e2c" />)}
+      {cells.map(([r, c]) => <rect key={`${r}-${c}`} x={c} y={r} width="1" height="1" fill="#323232" />)}
       {box(0, 0)}
       {box(0, n - 7)}
       {box(n - 7, 0)}
