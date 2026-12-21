@@ -1,0 +1,22 @@
+{
+  "name": "viandar-nachweis-katalog",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "swiyu Ecosystem Discovery Catalog, Ausgabe von VIANDAR Consulting",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/lexend": "5.3.0",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "react-router-dom": "7.18.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "5.0.3",
+    "vite": "7.1.7"
+  }
+}
